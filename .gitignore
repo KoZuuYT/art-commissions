@@ -1,0 +1,6 @@
+*.kra
+*.kra~
+__pycache__/
+.claude/
+tools/projects_path.txt
+tools/skip_layers.txt

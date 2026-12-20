@@ -1,0 +1,742 @@
+{
+ "sakamotobanner": {
+  "t": "Sakamoto — Justice Banner",
+  "g": [
+   "banner",
+   "celshaded"
+  ]
+ },
+ "sakamotoicon": {
+  "t": "Sakamoto — Icon",
+  "g": [
+   "icon",
+   "celshaded"
+  ]
+ },
+ "taroxtakamura": {
+  "t": "Taro × Takamura — Justice Battlegrounds",
+  "g": [
+   "banner",
+   "fullcolor"
+  ]
+ },
+ "tough-trio": {
+  "t": "Tough Trio",
+  "g": [
+   "banner",
+   "celshaded",
+   "multi"
+  ]
+ },
+ "bugadonagi": {
+  "t": "Nagi — Purple Phantom",
+  "g": [
+   "illustration",
+   "fullcolor"
+  ]
+ },
+ "cal-and-mita": {
+  "t": "Cal & Mita",
+  "g": [
+   "illustration",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "chunkyseal-99nightsintheforest": {
+  "t": "99 Nights in the Forest",
+  "g": [
+   "illustration",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "chunkyseal-and-meat": {
+  "t": "Seal & Meat",
+  "g": [
+   "illustration",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "gatito-coiso": {
+  "t": "Expression Sheet — Character Sprites",
+  "g": [
+   "sheet",
+   "celshaded"
+  ]
+ },
+ "freddy-and-joe-bathroomstalls": {
+  "t": "Bathroom Stalls",
+  "g": [
+   "illustration",
+   "fullcolor",
+   "drawnbg",
+   "multi"
+  ]
+ },
+ "joe-049jjs": {
+  "t": "SCP-049 Showdown",
+  "g": [
+   "illustration",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "joe-aiku": {
+  "t": "Aiku & Serpent",
+  "g": [
+   "illustration",
+   "celshaded"
+  ]
+ },
+ "joe-bachira": {
+  "t": "Bachira — Monster Within",
+  "g": [
+   "illustration",
+   "fullcolor"
+  ]
+ },
+ "joe-isagi": {
+  "t": "Isagi — Volley",
+  "g": [
+   "illustration",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "joe-ninja": {
+  "t": "Ninja Strike",
+  "g": [
+   "illustration",
+   "fullcolor"
+  ]
+ },
+ "joe-shadow": {
+  "t": "Shadow & Emeralds",
+  "g": [
+   "illustration",
+   "fullcolor"
+  ]
+ },
+ "kurome-chibi": {
+  "t": "Chibi Portrait",
+  "g": [
+   "icon",
+   "celshaded"
+  ]
+ },
+ "nagi-breakthrough-banner": {
+  "t": "Breakthrough — Nagi Banner",
+  "g": [
+   "banner",
+   "fullcolor"
+  ]
+ },
+ "mojay-slapping-max": {
+  "t": "The Slap",
+  "g": [
+   "illustration",
+   "fullcolor",
+   "drawnbg",
+   "multi"
+  ]
+ },
+ "reddy-nagi-azlspec": {
+  "t": "Nagi — Special Shot",
+  "g": [
+   "illustration",
+   "fullcolor"
+  ]
+ },
+ "yirai-and-sonia": {
+  "t": "Hourglass Duo",
+  "g": [
+   "illustration",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "yiraidanganronpa": {
+  "t": "Splatter — Danganronpa",
+  "g": [
+   "illustration",
+   "fullcolor"
+  ]
+ },
+ "aiku-thumbnail-max": {
+  "t": "Aiku — Serpent Tackle",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "genos": {
+  "t": "Genos Blast",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "goalbound-release": {
+  "t": "Goalbound — Release",
+  "g": [
+   "banner",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "jjs-jsd-crossover": {
+  "t": "JJS × JSD Crossover",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "kaiser-max-again": {
+  "t": "Kaiser — Night Match",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-and-cyan-horrorgame": {
+  "t": "RUN! — Horror Game",
+  "g": [
+   "thumbnail",
+   "celshaded",
+   "multi"
+  ]
+ },
+ "max-and-jimpee-kunigami-goalbound": {
+  "t": "Kunigami Clash",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "maxjimpee-inkgame": {
+  "t": "Ink Game — The Button",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg",
+   "multi"
+  ]
+ },
+ "maxlotus-rinsae": {
+  "t": "Rin & Sae — Split",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "maxsae-mojayshidou": {
+  "t": "Sae & Shidou",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "maxyukimiya3": {
+  "t": "Yukimiya Sprint",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-02domain": {
+  "t": "Domain Expansion",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-mimicryredmist": {
+  "t": "Mimicry — Red Mist",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-nelisagi-again": {
+  "t": "NEL Isagi Wings",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-aiku-2": {
+  "t": "Aiku — Croc Guard",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-aiku-3": {
+  "t": "Aiku — Bicycle Kick",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-announcer": {
+  "t": "The Announcer",
+  "g": [
+   "thumbnail",
+   "celshaded"
+  ]
+ },
+ "max-bachira-and-monster": {
+  "t": "Bachira & The Monster",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-bachira": {
+  "t": "Bachira Dribble",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-bankai": {
+  "t": "Bankai!",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-barou-sketch": {
+  "t": "Barou — Lion King",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-barou-thumbnail-no2": {
+  "t": "Barou — Explosion",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-charles": {
+  "t": "Charles — Chains",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-chidori": {
+  "t": "Chidori",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-chigiri": {
+  "t": "Chigiri — Panther",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-chigiri-2": {
+  "t": "Chigiri — Bullet Speed",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-dabi": {
+  "t": "Dabi — Blue Flames",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-demon-king": {
+  "t": "Demon King",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-donlorenzo-again": {
+  "t": "Don Lorenzo",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-dropkick": {
+  "t": "Drop Kick",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-gagamaru": {
+  "t": "Gagamaru — Save",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-gagamaru2": {
+  "t": "Gagamaru — Goal Line",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-gagamaru3": {
+  "t": "Gagamaru — Wild Instinct",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-gun-and-sword": {
+  "t": "Gun & Sword",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-hanami": {
+  "t": "Hanami",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-hiori": {
+  "t": "Hiori — Frozen Chains",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-ichigo": {
+  "t": "Ichigo — Hollow",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-isagi-egotistmachine": {
+  "t": "Isagi — Egotist Machine",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-isagi-stadium": {
+  "t": "Isagi — Stadium",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-isagi-u20": {
+  "t": "Isagi — U-20",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-kaiser-impact-beinschuss": {
+  "t": "Kaiser Impact",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-kaiser-projectegoist": {
+  "t": "Kaiser — Lightning",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-killua-adminchar": {
+  "t": "Killua Speed",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-kiyora": {
+  "t": "Kiyora — Ice Slide",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-kokichimuta": {
+  "t": "Kokichi Muta",
+  "g": [
+   "thumbnail",
+   "celshaded",
+   "drawnbg"
+  ]
+ },
+ "max-kunigami": {
+  "t": "Kunigami — Lefty Shot",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-kunigami2": {
+  "t": "Kunigami — Wild Card",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-kurona": {
+  "t": "Kurona — Pink Orbit",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-kurona-2": {
+  "t": "Kurona — Neon Strike",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-locked2": {
+  "t": "Locked 2",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-lorenzo": {
+  "t": "Lorenzo — Zombie Dribble",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-nanami": {
+  "t": "Nanami",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-naoya-again": {
+  "t": "Naoya — Projection",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-naoya-aurafarming": {
+  "t": "Naoya — Aura Farming",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-nelisagi-2": {
+  "t": "NEL Isagi — Blue Lock",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-outrunning-thunder": {
+  "t": "Outrunning Thunder",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-realmrampage-battleroyale": {
+  "t": "Battle Royale Drop",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-rematch": {
+  "t": "Rematch",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-rin-again": {
+  "t": "Rin — Again",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-rin-destroyer": {
+  "t": "Rin — Destroyer",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-rope-inkgame": {
+  "t": "Ink Game — The Rope",
+  "g": [
+   "thumbnail",
+   "celshaded",
+   "drawnbg"
+  ]
+ },
+ "max-sae": {
+  "t": "Sae — Pink Ink",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-shidou-thumbnail": {
+  "t": "Shidou — Big Bang",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-silksong": {
+  "t": "Silksong",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-skate": {
+  "t": "Skate",
+  "g": [
+   "thumbnail",
+   "celshaded"
+  ]
+ },
+ "max-soccerzero-playtest": {
+  "t": "GOAL!!! — Playtest",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-superman": {
+  "t": "Superman",
+  "g": [
+   "thumbnail",
+   "celshaded"
+  ]
+ },
+ "max-ulquiorra": {
+  "t": "Ulquiorra",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-vergil": {
+  "t": "Vergil",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "max-yukimiya-street": {
+  "t": "Yukimiya — Street",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-yutarika": {
+  "t": "Yuta & Rika",
+  "g": [
+   "thumbnail",
+   "celshaded"
+  ]
+ },
+ "max-zantetsu-pxg": {
+  "t": "Zantetsu — PXG",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "max-zeroresetturn": {
+  "t": "Zero Reset Turn",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "naoya-domain": {
+  "t": "Naoya — Domain",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "rayvaiy-and-max-barou-and-nagi": {
+  "t": "Barou & Nagi",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "multi"
+  ]
+ },
+ "scared-cyan-creepy-max": {
+  "t": "Creepy Cyan",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "drawnbg"
+  ]
+ },
+ "super-max": {
+  "t": "Super Saiyan Emeralds",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ },
+ "yukimiya-projectegoist-max": {
+  "t": "Yukimiya — Project Egoist",
+  "g": [
+   "thumbnail",
+   "fullcolor"
+  ]
+ }
+}

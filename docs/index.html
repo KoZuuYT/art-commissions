@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noai, noimageai">
+<title>kozzy. — Art Commissions</title>
+<meta name="description" content="Anime / manga style commissions by kozzy. Thumbnails, banners and icons with an interactive layer-by-layer portfolio.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23ff2e72'/><text x='16' y='24' font-size='22' font-family='Arial' font-weight='900' text-anchor='middle' fill='white'>k</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top">kozzy<b>.</b></a>
+  <div class="links"><a href="#gallery" data-t="nav_gallery"></a><a href="#prices" data-t="nav_prices"></a><a href="#about" data-t="nav_about"></a><a href="#rules" data-t="nav_rules"></a></div>
+  <a class="btn primary small" href="#order" data-t="nav_order"></a>
+  <button id="lang" class="icon" type="button" aria-label="Language"></button>
+  <button id="sound" class="icon" type="button" aria-label="Sound"></button>
+</nav>
+
+<header id="top" class="hero">
+  <div>
+    <span id="status" class="status"></span>
+    <p class="kicker" data-t="hero_kicker"></p>
+    <h1 data-t="hero_title"></h1>
+    <p class="muted" data-t="hero_sub"></p>
+    <p class="actions"><a class="btn primary" href="#order" data-t="cta_order"></a><a class="btn ghost" href="#gallery" data-t="cta_gallery"></a></p>
+    <p class="stats"><span><b id="s-arts"></b> <i data-t="stat_arts"></i></span><span><b id="s-layers"></b> <i data-t="stat_layers"></i></span></p>
+  </div>
+  <button id="hero-art" type="button" aria-label="Open featured artwork"><span class="slot"></span><span id="hero-name"></span></button>
+</header>
+
+<main>
+  <section id="gallery">
+    <h2 class="reveal" data-t="gallery_title"></h2><p class="muted reveal" data-t="gallery_sub"></p>
+    <div class="filters"><div id="chips"></div><div class="searchline"><input id="search" type="search" aria-label="Search"><span id="count" class="muted"></span></div></div>
+    <div id="grid"></div>
+    <p id="none" class="muted" data-t="none" hidden></p>
+    <p class="center"><button id="more" type="button" class="btn ghost" data-t="more"></button></p>
+  </section>
+
+  <section id="prices">
+    <h2 class="reveal" data-t="prices_title"></h2><p class="muted reveal" data-t="prices_sub"></p>
+    <div id="price-cards"></div>
+    <h2 class="reveal sub" data-t="time_title"></h2>
+    <div class="cols three">
+      <article class="box reveal"><b class="big" data-t="time_a"></b><p data-t="time_a_d"></p></article>
+      <article class="box reveal"><b class="big" data-t="time_b"></b><p data-t="time_b_d"></p></article>
+      <article class="box reveal"><b class="big" data-t="time_c"></b><p data-t="time_c_d"></p></article>
+    </div>
+    <p class="muted" data-t="time_note"></p>
+  </section>
+
+  <section id="about">
+    <h2 class="reveal" data-t="about_title"></h2>
+    <div class="cols">
+      <article class="box good reveal"><h3 data-t="good"></h3><ul><li data-t="g1"></li><li data-t="g2"></li><li data-t="g3"></li><li data-t="g4"></li></ul></article>
+      <article class="box bad reveal"><h3 data-t="bad"></h3><ul><li data-t="b1"></li><li data-t="b2"></li><li data-t="b3"></li><li data-t="b4"></li></ul><p class="muted" data-t="bad_note"></p></article>
+    </div>
+  </section>
+
+  <section id="rules">
+    <h2 class="reveal" data-t="rules_title"></h2>
+    <div class="cols four">
+      <article class="box reveal"><span class="num">01</span><h3 data-t="r1"></h3><p data-t="r1_d"></p></article>
+      <article class="box reveal"><span class="num">02</span><h3 data-t="r2"></h3><p data-t="r2_d"></p></article>
+      <article class="box reveal"><span class="num">03</span><h3 data-t="r3"></h3><p data-t="r3_d"></p></article>
+      <article class="box warn reveal"><span class="num">04</span><h3 data-t="r4"></h3><p data-t="r4_d"></p></article>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2 class="reveal" data-t="order_title"></h2><p class="muted reveal" data-t="order_sub"></p>
+    <div class="cols order">
+      <form id="order-form" class="box reveal" novalidate>
+        <div class="fields">
+          <label><span data-t="o_type"></span><select id="o-type"></select></label>
+          <label><span data-t="o_chars"></span><input id="o-chars" type="number" min="1" max="10" value="1"></label>
+          <label><span data-t="o_bg"></span><select id="o-bg"></select></label>
+          <label><span data-t="o_cur"></span><select id="o-cur"><option>USD</option><option>GBP</option></select></label>
+          <label><span data-t="o_deadline"></span><input id="o-date" type="date"></label>
+          <label class="wide"><span data-t="o_refs"></span><input id="o-refs" type="text"></label>
+          <label class="wide"><textarea id="o-desc" rows="6" aria-label="Description"></textarea></label>
+        </div>
+        <label class="check"><input id="o-ack" type="checkbox"><span data-t="o_ack"></span></label>
+        <button class="btn primary" type="submit" data-t="o_copy"></button>
+      </form>
+      <aside class="discord reveal" id="contact">
+        <div class="banner"></div>
+        <div class="avatar">k</div>
+        <h3 id="d-user"></h3><small id="d-id"></small>
+        <h4 data-t="contact_title"></h4><p data-t="contact_sub"></p>
+        <a id="d-open" class="btn blurple" target="_blank" rel="noopener" data-t="d_open"></a>
+        <button id="d-copy" type="button" class="btn ghost" data-t="d_copy"></button>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer data-t="footer"></footer>
+<div id="toast" role="status"></div>
+<noscript>This portfolio needs JavaScript.</noscript>
+<script src="js/config.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/core.js"></script>
+<script src="js/viewer.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
