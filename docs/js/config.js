@@ -13,7 +13,7 @@ window.CONFIG = {
   ],
   text: {
     en: {
-      nav_gallery: "Gallery", nav_prices: "Prices", nav_about: "Strengths & limits", nav_rules: "Rules", nav_order: "Order",
+      nav_gallery: "Gallery", nav_prices: "Prices", nav_about: "Strengths & limits", nav_rules: "Rules", nav_order: "Order", nav_sister: "3D Models ↗", foot_sister: "I also make 3D models in Blockbench → see my 3D portfolio ↗",
       open: "Commissions OPEN", closed: "Commissions CLOSED",
       hero_kicker: "Digital artist · anime / manga style", hero_title: "Art that hits like a final shot.",
       hero_sub: "Thumbnails, banners, icons and illustrations. Open any piece and take it apart, layer by layer.",
@@ -53,7 +53,7 @@ window.CONFIG = {
       footer: "All artwork © kozzy. Do not copy, repost or use for AI training."
     },
     pt: {
-      nav_gallery: "Galeria", nav_prices: "Preços", nav_about: "Pontos fortes e limites", nav_rules: "Regras", nav_order: "Pedir",
+      nav_gallery: "Galeria", nav_prices: "Preços", nav_about: "Pontos fortes e limites", nav_rules: "Regras", nav_order: "Pedir", nav_sister: "Modelos 3D ↗", foot_sister: "Também faço modelos 3D no Blockbench → veja meu portfólio 3D ↗",
       open: "Comissões ABERTAS", closed: "Comissões FECHADAS",
       hero_kicker: "Artista digital · estilo anime / mangá", hero_title: "Arte com impacto de chute decisivo.",
       hero_sub: "Thumbnails, banners, ícones e ilustrações. Abra qualquer arte e desmonte camada por camada.",

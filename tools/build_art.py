@@ -169,8 +169,22 @@ def process(path):
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     files = sorted(glob.glob(BASE+r"\comissoes\**\*.kra", recursive=True)) + sorted(glob.glob(BASE+r"\thumbs do max\*.kra"))
+    only = [a for a in sys.argv[2:] if a.lower().endswith('.kra')]   # optional: rebuild just these files
+    if only:
+        files = only
     with Pool(max(2, os.cpu_count()-2)) as p:
         arts = p.map(process, files, chunksize=1)
+    if only:   # merge into the existing index
+        idx = os.path.join(OUT, '_index.json')
+        old = {a['slug']: a for a in json.load(open(idx, encoding='utf-8'))}
+        for a in arts:
+            old[a['slug']] = {k: v for k, v in a.items() if k != 'tree'}
+        for a in arts:
+            json.dump(a.pop('tree'), open(os.path.join(OUT, a['slug']+'.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        json.dump(list(old.values()), open(idx, 'w', encoding='utf-8'), ensure_ascii=False)
+        print('added/updated:', [a['slug'] for a in arts], sum(a['layers'] for a in arts), 'layers')
+        import make_tags
+        sys.exit(0)
     for a in arts:
         json.dump(a.pop('tree'), open(os.path.join(OUT, a['slug']+'.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(arts, open(os.path.join(OUT, '_index.json'), 'w', encoding='utf-8'), ensure_ascii=False)

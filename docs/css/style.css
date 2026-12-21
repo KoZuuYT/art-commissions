@@ -171,3 +171,4 @@ canvas{-webkit-user-drag:none;pointer-events:none}
 @media(max-width:480px){nav{gap:.5rem;padding-inline:4vw}}
 @media print{body{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+footer a.sister{display:block;margin-top:10px;color:var(--pink,#ff2e72);font-weight:600;text-decoration:none}footer a.sister:hover{text-decoration:underline}

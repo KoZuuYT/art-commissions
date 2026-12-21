@@ -738,5 +738,13 @@
    "thumbnail",
    "fullcolor"
   ]
+ },
+ "chunky-ballbreaker": {
+  "t": "Chunky & Ball Breaker",
+  "g": [
+   "thumbnail",
+   "fullcolor",
+   "multi"
+  ]
  }
 }
